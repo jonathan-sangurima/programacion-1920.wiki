@@ -8,3 +8,4 @@ _**Jonathan Sangurima**_
 * **git commint -a -m¨mensajes¨**  =Se indica un mensaje para el archivo que estemos modificando
 * **git status** =Indicar el estado del repositorio
 * **git pull [actualizar cambios que esta en el servidor]** 
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/programacion-1920/master/DSC02920.jpg" width="100">
