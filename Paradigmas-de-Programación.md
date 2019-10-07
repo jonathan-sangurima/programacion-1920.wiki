@@ -16,6 +16,8 @@ Un paradigma de programación consiste en un método para llevar a cabo cómputo
 *  **Por Procedimientos:** En los paradigmas por procedimiento el programador se concentra en el procesamiento, en el el algoritmo requerido para llegar a cabo el cómputo deseado.
 
 Habitualmente se mezclan todos los tipos de paradigmas a la hora de hacer la programación. De esa manera se origina la programación multiparadigma, pero el que actualmente es más usado de todos esos paradigmas es el de la programación **orientada a objetos**.
+
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/programacion-1920/master/imagen%20UTPL.png" width="300">
  
 
 
