@@ -8,9 +8,11 @@ Paradigma de programacion es una propuesta tecnológica que es adoptada por una 
 Un paradigma de programacion consiste en un método para llevar a cabo cómputos y la forma en la que deben estructurarse y organizarse las tareas que debe realizar un programa.
 ## Tipos de Paradigmas:
 * **Declarativa:** Es un paradigma de programación que se basa en un conjunto de condiciones, proposiciones, ecuaciones que describen el problema y detallan su solución.
-* **D.Funcional:** La programación funcional tiene sus raices en el calculo lambda.
-* **D.Lógica:** La programación lógica se basa en el concepto de predicado o relación entre elementos.
-* **Orientada a objetos:** Bsado en objetos que son entidades con estado, método e indentidad.
+* **Programación Funcional:** La programación funcional tiene sus raices en el calculo lambda.
+* **Programación Lógica:** La programación lógica se basa en el concepto de predicado o relación entre elementos.
+* **Orientada a objetos:** Basada en objetos que son entidades con estado, método e indentidad.
+*  **Programación Imperativa:** Esta basado en términos del estado del programa y sentencias que cambian el estado de programa.
+*  **Por Procedimientos:** En los paradigmas por procedimiento el programador se concentra en el procesamiento, en el el algoritmo requerido para llegar a cabo el cómputo deseado.
  
 
 
