@@ -1,5 +1,5 @@
 # PARADIGMAS DE PROGRAMACIÓN
-
+https://raw.githubusercontent.com/jonathan-sangurima/programacion-1920/master/paradigmas.jpg
 ### Nombre:
 _**Jonathan Sangurima**_
 ## Descripción:
