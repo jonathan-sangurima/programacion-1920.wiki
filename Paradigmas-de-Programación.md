@@ -5,7 +5,7 @@ _**Jonathan Sangurima**_
 ## Descripción:
 Paradigma de programación es una propuesta tecnológica que es adoptada por una **Comunidad** de **Programadores** cuyo núcleo central es incuestionable en cuanto a que únicamente trata de resolver uno o varios problemas claramente delimitados.
 ## ¿En qué consiste?
-Un paradigma de programacion consiste en un método para llevar a cabo cómputos y la forma en la que deben estructurarse y organizarse las tareas que debe realizar un programa.
+Un paradigma de programación consiste en un método para llevar a cabo cómputos y la forma en la que deben estructurarse y organizarse las tareas que debe realizar un programa.
 ## Tipos de Paradigmas:
 * **Declarativa:** Es un paradigma de programación que se basa en un conjunto de condiciones, proposiciones, ecuaciones que describen el problema y detallan su solución.
 * **Programación Funcional:** La programación funcional tiene sus raices en el calculo lambda.
