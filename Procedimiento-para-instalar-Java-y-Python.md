@@ -3,6 +3,7 @@
 _**Jonathan Sangurima**_
 ## Procedimiento para instalar Java
 1. Vamos a la página de descarga o al link de descarga del manuel que en este caso seria **https://www.oracle.com/technetwork/es/java/javase/downloads/index.html** .
+<img src="https://raw.githubusercontent.com/jonathan-sangurima/programacion-1920/master/CapturaJava.png" width="100">
 2. Elegimos la versión de Java que queramos descargar.
 3. Hacemos clic en descargar.
 4. Aparecerá un cuadro de diálogo Descarga de archivos y pedirá que ejecute o guarde el archivo descargado. Para ejecutar el instalador,hacemos clic en Ejecutar.
