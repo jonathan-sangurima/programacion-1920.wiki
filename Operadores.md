@@ -3,6 +3,8 @@ _*Jonathan Sangurima*_
 
 # Operadores Aritméticos
 
+Los operadores aritméticos son los mas sencillos de todos, se utilizan para realizar operaciones aritméticas básicas, es decir sumas, restas, multiplicación división, modulo/residual, y exponenciales
+
 ### Operador............Descripción................Ejemplo
 
 +.......................................Suma................................r=3+2 # r es 5
@@ -26,6 +28,8 @@ Nota. Algunos operadores sirven para tipo str también, por ejemplo 'Py' + 'thon
 
 # Operadores Lógicos
 
+Operadores lógicos se utilizan en Python, podremos notar que muchos de los operadores son muy conocidos y ya lo hemos usado antes; sin embargo en algunos casos como por ejemplo en la potencia su símbolo será (**) dos asteriscos. También hablaremos acerca de los operadores de relaciones y lógicos donde su resultado siempre será un booleano.
+
 Operadores lógicos: Devuelven un bool. 
 
 ### Operador..........Descripción........................Ejemplo
@@ -38,7 +42,9 @@ not........................................No a.................................
 
 # Operadores Relacionales 
 
-    Operadores relacionales: comparan dos expresiones y devuelven un bool. 
+Los operadores relacionales son símbolos que se usan para comparar dos valores. Si el resultado de la comparación es correcto la expresión considerada es verdadera, en caso contrario es falsa.
+
+Operadores relacionales: comparan dos expresiones y devuelven un bool. 
 
 ### Operador...............Descripción.........................Ejemplo
 
