@@ -29,4 +29,75 @@ nextLine() los Avances de este escáner pasado de la línea actual y devuelve la
 
 En resumen: si usted está ingresando a una matriz de cadena de longitud t, entonces Escáner#nextLine() espera que las líneas t, cada entrada en la matriz de cadena se diferencia de los otros con la tecla enter.Y Escáner#next() seguirá tomando las entradas hasta que pulse enter, pero las tiendas de cadena(palabra) dentro de la matriz, la cual es separada por espacios en blanco.
 
+**nextLine ejemplo:**
+
+import java.util.Scanner;
+
+class TestRevised {
+
+    public void menu() {
+
+        Scanner scanner = new Scanner(System.in);
+
+
+        System.out.print("Enter a sentence:\t");
+
+        String sentence = scanner.nextLine();
+
+
+        System.out.print("Enter an index:\t");
+
+        int index = scanner.nextInt();
+
+
+        System.out.println("\nYour sentence:\t" + sentence);
+
+        System.out.println("Your index:\t" + index);
+
+    }
+
+}
+
+
+**next ejemplo:**
+
+
+import java.util.*;
+
+class MyStudentDetails{
+
+    public static void main (String args[]){
+
+        Scanner s = new Scanner(System.in);
+
+        System.out.println("Enter Your Name: ");
+
+        String name = s.next();
+
+        System.out.println("Enter Your Age: ");
+
+        int age = s.nextInt();
+
+        System.out.println("Enter Your E-mail: ");
+
+        String email = s.next();
+
+        System.out.println("Enter Your Address: ");
+
+        String address = s.next();
+
+
+        System.out.println("Name: "+name);
+
+        System.out.println("Age: "+age);
+
+        System.out.println("E-mail: "+email);
+
+        System.out.println("Address: "+address);
+
+    }
+
+}
+
+
 
